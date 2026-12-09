@@ -81,14 +81,20 @@ const serviceArtwork = {
 //   steps (3 "how it works" steps), highlights (2 short chips floating on the screenshot),
 //   features (all shown on the products page),
 //   platforms, image (put files in /public/images/products/ and use '/images/products/your-file.webp'),
+//   site (the product's own web address, e.g. 'monitor.rigweda.com'),
+//   icon + logo (brand mark and wordmark SVGs in /public/images/products/logos/), or monogram (2–3 letters)
+//   when the product has no logo yet,
 //   status ('Live' | 'Beta' | 'Early Access' | 'Coming Soon').
 const products = [
   {
     slug: 'rigweda-monitor',
+    site: 'monitor.rigweda.com',
+    icon: '/images/products/logos/rigweda-monitor-icon.svg',
+    logo: '/images/products/logos/rigweda-monitor-logo.svg',
     seoTitle: 'Employee Monitoring & HRMS Software | Rigweda Monitor',
     seoDescription: 'Rigweda Monitor tracks live activity, productivity, attendance, and screen captures, with an employee mobile app and a Windows agent. Book a free demo.',
     keywords: 'employee monitoring software, HRMS software India, employee activity tracking, productivity monitoring, attendance software',
-    accent: '#f5b83d',
+    accent: '#f2bd1d',
     audience: 'For HR teams, managers, and remote or hybrid companies.',
     steps: ['Install the desktop agent on work machines', 'Employees check in from the web or mobile app', 'Managers see live activity, alerts, and reports'],
     highlights: ['Live monitoring', 'Off-task alerts'],
@@ -102,97 +108,114 @@ const products = [
     status: 'Live'
   },
   {
-    slug: 'taskpulse',
-    seoTitle: 'AI Task Reminder App with Calls | TaskPulse by Rigweda',
-    seoDescription: 'TaskPulse is an AI task reminder app that escalates from push notifications to voice alerts to phone calls until you finish, with focus mode and streaks.',
+    slug: 'popsky',
+    site: 'popsky.rigweda.com',
+    icon: '/images/products/logos/popsky-icon.svg',
+    logo: '/images/products/logos/popsky-logo.svg',
+    seoTitle: 'AI Task Reminder App with Calls | Popsky by Rigweda',
+    seoDescription: 'Popsky is an AI task reminder app that escalates from push notifications to voice alerts to phone calls until you finish, with focus mode and streaks.',
     keywords: 'AI task reminder app, task reminder with phone call, AI to-do list, accountability app, productivity app',
-    accent: '#22c55e',
+    accent: '#5a5fd8',
     audience: 'For students, professionals, and anyone who keeps putting things off.',
     steps: ['Add a task and its deadline', 'Get an AI daily briefing and nudges at the right time', 'Finish it in focus mode and keep your balloon floating'],
     highlights: ['Push → voice → call', 'AI daily briefing'],
-    name: 'TaskPulse',
+    name: 'Popsky',
     category: 'AI Productivity',
     tagline: 'The AI task app that follows up until it is done.',
-    description: 'TaskPulse is not a passive to-do list. An AI daily briefing sets your priorities, then reminders escalate from a push notification to a voice alert to a real phone call until the task is finished. Every task floats as a balloon in your sky, and it pops if you miss it.',
+    description: 'Popsky is not a passive to-do list. An AI daily briefing sets your priorities, then reminders escalate from a push notification to a voice alert to a real phone call until the task is finished. Every task floats as a balloon in your sky, and it pops if you miss it.',
     features: ['AI daily briefing and smart prioritisation', 'Escalating reminders: push, voice alert, then phone call', 'Focus timer that pauses other reminders', 'Balloon sky that turns tasks into a game', 'Weekly stats, streaks, and your best time of day', 'Quiet hours and per-task reminder control'],
     platforms: ['iOS', 'Android'],
-    image: '/images/products/taskpulse.webp',
+    image: '/images/products/popsky.webp',
     status: 'Live'
   },
   {
-    slug: 'gradesight',
-    seoTitle: 'Learning Management System for Schools | GradeSight',
-    seoDescription: 'GradeSight is a learning platform for K–12 schools and colleges: courses, quizzes, gradebook, attendance, an AI assistant, and school-wide reporting.',
+    slug: 'scholvia',
+    site: 'scholvia.rigweda.com',
+    icon: '/images/products/logos/scholvia-icon.svg',
+    logo: '/images/products/logos/scholvia-logo.svg',
+    seoTitle: 'Learning Management System for Schools | Scholvia',
+    seoDescription: 'Scholvia is a learning platform for K–12 schools and colleges: courses, quizzes, gradebook, attendance, an AI assistant, and school-wide reporting.',
     keywords: 'learning management system, LMS for schools, school learning platform, online gradebook, K-12 LMS, college LMS',
-    accent: '#e85d9a',
+    accent: '#3057d8',
     audience: 'For K–12 schools, colleges, and school districts.',
     steps: ['Your school creates accounts for teachers and students', 'Teachers build courses, assignments, and quizzes', 'Everyone sees progress, grades, and what needs attention today'],
     highlights: ['SpeedGrader', 'AI class assistant'],
-    name: 'GradeSight',
+    name: 'Scholvia',
     category: 'Education & LMS',
     tagline: 'One place to teach, learn, and see how every student is doing.',
     description: 'Courses, assignments, quizzes, grades, calendars, and messages in one platform. Teachers grade faster with SpeedGrader and an AI assistant, students always know what is next, and school leaders see who needs help today.',
     features: ['Courses and modules with due dates', 'Quizzes, question banks, rubrics, and SpeedGrader', 'Gradebook, attendance, and class insights', 'AI assistant for teachers and students', 'Announcements, calendar, and private inbox', 'Multi-school reporting with each school’s data kept separate'],
     platforms: ['Web'],
-    image: '/images/products/gradesight.webp',
+    image: '/images/products/scholvia.webp',
     status: 'Live'
   },
   {
-    slug: 'rigweda-voice',
-    seoTitle: 'AI Voice Agent & AI Calling Software | Rigweda Voice',
-    seoDescription: 'Rigweda Voice deploys multilingual AI voice agents for inbound support and outbound calls, with live call monitoring, WhatsApp journeys, and analytics.',
+    slug: 'hellona',
+    site: 'hellona.rigweda.com',
+    icon: '/images/products/logos/hellona-icon.svg',
+    logo: '/images/products/logos/hellona-logo.svg',
+    seoTitle: 'AI Voice Agent & AI Calling Software | Hellona',
+    seoDescription: 'Hellona deploys multilingual AI voice agents for inbound support and outbound calls, with live call monitoring, WhatsApp journeys, and analytics.',
     keywords: 'AI voice agent, AI calling software, AI call center, voice bot India, automated calling software',
-    accent: '#a879ff',
+    accent: '#1cb5b4',
     audience: 'For support centres, sales teams, and service businesses.',
     steps: ['Create an agent and choose its voice and languages', 'Connect your phone numbers and call flows', 'Watch live calls and review call analytics'],
     highlights: ['Multilingual agents', 'Live call board'],
-    name: 'Rigweda Voice',
+    name: 'Hellona',
     category: 'AI Voice Calling',
     tagline: 'AI voice agents that answer and make calls for your business.',
     description: 'Deploy natural-sounding AI voice agents for inbound support and outbound campaigns in multiple languages, then watch live calls, queues, and transfers from one console.',
     features: ['Multilingual AI voice agents', 'Inbound support and outbound campaigns', 'Live call board with queue and transfer health', 'Phone number pool and WhatsApp journeys', 'Call analytics and tone profiles'],
     platforms: ['Web', 'Phone', 'WhatsApp'],
-    image: '/images/products/rigweda-voice.webp',
+    image: '/images/products/hellona.webp',
     status: 'Live'
   },
   {
-    slug: 'find-face',
-    seoTitle: 'Face Recognition & CCTV Software | Find Face by Rigweda',
-    seoDescription: 'Find Face identifies registered people in photos and live CCTV feeds, keeps an automatic entry log, and alerts you to unknown faces with snapshots.',
+    slug: 'recogvo',
+    site: 'recogvo.rigweda.com',
+    icon: '/images/products/logos/recogvo-icon.svg',
+    logo: '/images/products/logos/recogvo-logo.svg',
+    seoTitle: 'Face Recognition & CCTV Software | Recogvo by Rigweda',
+    seoDescription: 'Recogvo identifies registered people in photos and live CCTV feeds, keeps an automatic entry log, and alerts you to unknown faces with snapshots.',
     keywords: 'face recognition software, CCTV face recognition, face attendance system, facial recognition India',
-    accent: '#2fd8ff',
+    accent: '#17b3dc',
     audience: 'For offices, campuses, and secured facilities.',
     steps: ['Register people with a few photos', 'Connect your CCTV or IP cameras', 'Get matches, entry logs, and unknown-person alerts'],
     highlights: ['Real-time CCTV', 'Automatic entry log'],
-    name: 'Find Face',
+    name: 'Recogvo',
     category: 'Computer Vision',
     tagline: 'Face recognition for photos and live CCTV.',
     description: 'Register people once, then identify them instantly in photos or live CCTV feeds. Every match is written to an entry log, and unknown faces trigger alerts with incident snapshots.',
     features: ['Real-time CCTV face matching', 'Match faces in uploaded photos', 'Automatic entry log', 'Unknown-person alerts with snapshots', 'Face registration and face login'],
     platforms: ['Windows', 'CCTV / IP cameras'],
-    image: '/images/products/find-face.webp',
+    image: '/images/products/recogvo.webp',
     status: 'Beta'
   },
   {
-    slug: 'workhub',
-    seoTitle: 'Project & Task Management Software | WorkHub by Rigweda',
-    seoDescription: 'WorkHub brings projects, tasks, boards, calendars, documents, and reports into one workspace so teams always know what to do next. Book a demo.',
+    slug: 'sprintvo',
+    site: 'sprintvo.rigweda.com',
+    icon: '/images/products/logos/sprintvo-icon.svg',
+    logo: '/images/products/logos/sprintvo-logo.svg',
+    seoTitle: 'Project & Task Management Software | Sprintvo by Rigweda',
+    seoDescription: 'Sprintvo brings projects, tasks, boards, calendars, documents, and reports into one workspace so teams always know what to do next. Book a demo.',
     keywords: 'project management software, task management tool, team workspace, work management software India',
-    accent: '#4f8cff',
+    accent: '#2f6bff',
     audience: 'For product, agency, and operations teams.',
     steps: ['Create projects and invite your team', 'Plan tasks with owners, priorities, and due dates', 'Track progress on boards, calendars, and reports'],
     highlights: ['Projects & tasks', 'Team activity feed'],
-    name: 'WorkHub',
+    name: 'Sprintvo',
     category: 'Project & Task Management',
     tagline: 'One workspace for projects, tasks, and team workflows.',
     description: 'Track every project’s progress, assign and prioritise tasks, and follow team activity from a single dashboard, with boards, calendars, documents, and reports alongside.',
     features: ['Project overview with progress and due dates', 'Tasks with priority, status, and assignees', 'Boards, calendar, and goals', 'Documents and knowledge base', 'Reports, automation, and team activity feed'],
     platforms: ['Web'],
-    image: '/images/products/workhub.webp',
+    image: '/images/products/sprintvo.webp',
     status: 'Early Access'
   },
   {
     slug: 'itr-filing',
+    site: 'itrfiling.rigweda.com',
+    monogram: 'ITR',
     seoTitle: 'Online ITR Filing & CA Compliance Platform | Rigweda',
     seoDescription: 'File ITR, manage GST and payroll compliance, upload documents securely, and chat with an assigned CA, all in one online tax platform. Book a demo.',
     keywords: 'online ITR filing, CA assisted tax filing, GST compliance software, income tax filing platform India',
@@ -211,6 +234,8 @@ const products = [
   },
   {
     slug: 'rydngo',
+    site: 'rydngo.rigweda.com',
+    monogram: 'RN',
     seoTitle: 'Self-Drive Car Rental Software | RydNGo by Rigweda',
     seoDescription: 'RydNGo is a self-drive car rental platform with hourly, daily, and weekly bookings, coupons, protection plans, owner payouts, and an admin panel.',
     keywords: 'car rental software, self drive car rental platform, car rental booking system, fleet rental software India',
@@ -757,6 +782,44 @@ function TeamOrbitGraphic() {
   );
 }
 
+type Product = (typeof products)[number] & { icon?: string; logo?: string; monogram?: string };
+
+// Picks dark or white text for anything printed on the product's accent colour.
+function accentStyle(product: Product) {
+  const hex = product.accent.replace('#', '');
+  const [r, g, b] = [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
+  const luminance = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  return { '--accent': product.accent, '--accent-ink': luminance > 0.36 ? '#061826' : '#ffffff' } as React.CSSProperties;
+}
+
+// The product's app icon on a white tile, or a lettered tile in its accent colour when it has no logo yet.
+function ProductMark({ product, size = 'md' }: { product: Product; size?: 'xs' | 'sm' | 'md' | 'lg' }) {
+  return (
+    <span className={`product-mark product-mark-${size}`} style={accentStyle(product)} aria-hidden="true">
+      {product.icon ? <img src={product.icon} alt="" width="64" height="64" decoding="async" /> : <span className="product-mark-text">{product.monogram}</span>}
+    </span>
+  );
+}
+
+function ProductLogoWall() {
+  return (
+    <section className="product-logo-wall" aria-label="Rigweda products">
+      <p>The Rigweda product family</p>
+      <ul>
+        {(products as Product[]).map((product) => (
+          <li key={product.slug}>
+            <Link to={`/products/${product.slug}`} style={accentStyle(product)}>
+              {product.logo
+                ? <img src={product.logo} alt={product.name} height="40" decoding="async" />
+                : <><ProductMark product={product} size="sm" /><span>{product.name}</span></>}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 function HomeHero() {
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
@@ -776,7 +839,7 @@ function HomeHero() {
   }, [active]);
 
   return (
-    <section className="home-hero" aria-labelledby="home-hero-title" style={{ '--accent': product.accent } as React.CSSProperties}>
+    <section className="home-hero" aria-labelledby="home-hero-title" style={accentStyle(product)}>
       <div className="home-hero-bg" aria-hidden="true"><span className="aurora aurora-1" /><span className="aurora aurora-2" /><span className="aurora aurora-3" /><span className="home-hero-grid" /></div>
       <div className="home-hero-copy">
         <p className="home-hero-pill"><span className="pulse-dot" aria-hidden="true" />{products.length} products · {live.length} live today</p>
@@ -788,7 +851,7 @@ function HomeHero() {
         </div>
         <div className="home-hero-live">
           <span>Live now</span>
-          <ul>{live.map((item) => <li key={item.slug}><Link to={`/products/${item.slug}`} style={{ '--accent': item.accent } as React.CSSProperties}><b aria-hidden="true" />{item.name}</Link></li>)}</ul>
+          <ul>{live.map((item) => <li key={item.slug}><Link to={`/products/${item.slug}`} style={accentStyle(item)}><ProductMark product={item} size="xs" />{item.name}</Link></li>)}</ul>
         </div>
       </div>
       <div className="home-hero-stage" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} onFocus={() => setPaused(true)} onBlur={() => setPaused(false)}>
@@ -796,7 +859,7 @@ function HomeHero() {
         <div className="stage-panel stage-panel-1" aria-hidden="true" />
         <div className="stage-panel stage-panel-2" aria-hidden="true" />
         <Link className="stage-frame" to={`/products/${product.slug}`} aria-label={`Open ${product.name}`}>
-          <div className="spotlight-bar" aria-hidden="true"><i /><i /><i /><span>{product.name}</span></div>
+          <div className="spotlight-bar" aria-hidden="true"><i /><i /><i /><span>{product.icon && <img src={product.icon} alt="" />}{product.name}</span></div>
           <div className="stage-screens">
             {products.map((item, index) => (
               <img
@@ -811,11 +874,11 @@ function HomeHero() {
             ))}
           </div>
         </Link>
-        <div className="stage-chip stage-chip-top" key={`top-${product.slug}`}><b aria-hidden="true" />{product.name}<em>{product.status}</em></div>
+        <div className="stage-chip stage-chip-top" key={`top-${product.slug}`}><ProductMark product={product} size="sm" />{product.name}<em>{product.status}</em></div>
         <div className="stage-chip stage-chip-bottom" key={`bottom-${product.slug}`}><span className="product-category">{product.category}</span>{product.highlights[0]}</div>
         <div className="stage-dots" role="group" aria-label="Choose a product to preview">
           {products.map((item, index) => (
-            <button key={item.slug} type="button" className={index === active ? 'is-active' : ''} aria-label={`Show ${item.name}`} aria-pressed={index === active} onClick={() => setActive(index)} style={{ '--accent': item.accent } as React.CSSProperties} />
+            <button key={item.slug} type="button" className={index === active ? 'is-active' : ''} aria-label={`Show ${item.name}`} aria-pressed={index === active} onClick={() => setActive(index)} style={accentStyle(item)} />
           ))}
         </div>
       </div>
@@ -826,9 +889,9 @@ function HomeHero() {
 function Home() {
   return (
     <div className="home-page">
-      <HeadMeta title="Rigweda Technologies | HRMS, AI Voice & Business Software" description="Rigweda Technologies builds its own software: Rigweda Monitor, TaskPulse, GradeSight for schools, Rigweda Voice AI calling, Find Face recognition, WorkHub, ITR Filing, and RydNGo, plus web, app, and AI services." keywords="Rigweda Technologies, Rigweda products, HRMS software, employee monitoring, AI voice agent, face recognition, task management, ITR filing, car rental software" />
+      <HeadMeta title="Rigweda Technologies | HRMS, AI Voice & Business Software" description="Rigweda Technologies builds its own software: Rigweda Monitor, Popsky, Scholvia for schools, Hellona AI calling, Recogvo face recognition, Sprintvo, ITR Filing, and RydNGo, plus web, app, and AI services." keywords="Rigweda Technologies, Rigweda products, HRMS software, employee monitoring, AI voice agent, face recognition, task management, ITR filing, car rental software" />
       <HomeHero />
-      <section className="trust-strip"><span>Rigweda Monitor</span><span>TaskPulse</span><span>GradeSight</span><span>Rigweda Voice</span><span>Find Face</span><span>WorkHub</span><span>ITR Filing</span><span>RydNGo</span></section>
+      <ProductLogoWall />
       <ProductStats />
       <ProductSpotlights />
       <ProductRoadmap />
@@ -1677,6 +1740,10 @@ function About() {
 
 const productStatusClass = (status) => `product-status status-${status.toLowerCase().replace(/\s+/g, '-')}`;
 
+function ProductSiteLink({ product }: { product: Product }) {
+  return <a className="product-link product-site-link" href={`https://${product.site}`} target="_blank" rel="noopener">{product.site} <span aria-hidden="true">↗</span></a>;
+}
+
 function ProductAction() {
   return <Link className="product-link" to="/contactus#contact-form">Request a demo <span aria-hidden="true">→</span></Link>;
 }
@@ -1691,29 +1758,30 @@ function ProductPage() {
       <HeadMeta title={product.seoTitle} description={product.seoDescription} keywords={product.keywords} path={`/products/${product.slug}`} />
       <section className="section product-page-hero">
         <nav className="breadcrumbs" aria-label="Breadcrumb"><Link to="/">Home</Link><span aria-hidden="true">/</span><Link to="/products">Products</Link><span aria-hidden="true">/</span><span aria-current="page">{product.name}</span></nav>
-        <article className="spotlight" style={{ '--accent': product.accent } as React.CSSProperties}>
+        <article className="spotlight" style={accentStyle(product)}>
           <div className="spotlight-copy">
-            <span className="product-category">{product.category} · {product.status}</span>
+            <div className="product-brand"><ProductMark product={product} size="lg" /><span className="product-category">{product.category} · {product.status}</span></div>
             <h1>{product.name}</h1>
             <p className="spotlight-tagline">{product.tagline}</p>
             <p className="spotlight-audience">{product.audience}</p>
             <p>{product.description}</p>
             <div className="product-actions">
               <Link className="spotlight-cta" to="/contactus#contact-form">Request a demo <span aria-hidden="true">→</span></Link>
+              <ProductSiteLink product={product} />
               <Link className="product-link" to="/products">All products</Link>
             </div>
           </div>
           <div className="spotlight-visual">
             <div className="spotlight-glow" aria-hidden="true" />
             <div className="spotlight-frame">
-              <div className="spotlight-bar" aria-hidden="true"><i /><i /><i /><span>{product.name}</span></div>
+              <div className="spotlight-bar" aria-hidden="true"><i /><i /><i /><span>{product.icon && <img src={product.icon} alt="" />}{product.name}</span></div>
               <img src={product.image} alt={`${product.name} screen`} fetchPriority="high" />
             </div>
             {product.highlights.map((chip, chipIndex) => <span className={`spotlight-chip chip-${chipIndex + 1}`} key={chip}><b aria-hidden="true" />{chip}</span>)}
           </div>
         </article>
       </section>
-      <section className="section product-page-details" style={{ '--accent': product.accent } as React.CSSProperties}>
+      <section className="section product-page-details" style={accentStyle(product)}>
         <div className="product-page-block">
           <p className="section-kicker">How it works</p>
           <h2>Up and running in three steps.</h2>
@@ -1732,10 +1800,10 @@ function ProductPage() {
         <h2 id="other-products-title">Explore our other products.</h2>
         <div className="other-products">
           {others.map((item) => (
-            <Link className="other-product" key={item.slug} to={`/products/${item.slug}`} style={{ '--accent': item.accent } as React.CSSProperties}>
+            <Link className="other-product" key={item.slug} to={`/products/${item.slug}`} style={accentStyle(item)}>
               <img src={item.image} alt="" loading="lazy" />
               <span className="product-category">{item.category}</span>
-              <strong>{item.name}</strong>
+              <strong><ProductMark product={item} size="xs" />{item.name}</strong>
               <span>{item.tagline}</span>
             </Link>
           ))}
@@ -1754,10 +1822,10 @@ function ProductsPage() {
   }, [location.hash]);
   return (
     <>
-      <HeadMeta title="Our Products | Rigweda Technologies" description="Rigweda Technologies products: Rigweda Monitor employee monitoring and HRMS, TaskPulse AI reminders, GradeSight learning platform, Rigweda Voice AI calling, Find Face recognition, WorkHub, ITR Filing, and RydNGo." keywords="Rigweda products, HRMS software, employee monitoring, task management, ITR filing software, car rental software, AI voice agent, face recognition, LMS for schools, AI task reminder app" path="/products" />
+      <HeadMeta title="Our Products | Rigweda Technologies" description="Rigweda Technologies products: Rigweda Monitor employee monitoring and HRMS, Popsky AI reminders, Scholvia learning platform, Hellona AI calling, Recogvo face recognition, Sprintvo, ITR Filing, and RydNGo." keywords="Rigweda products, HRMS software, employee monitoring, task management, ITR filing software, car rental software, AI voice agent, face recognition, LMS for schools, AI task reminder app" path="/products" />
       <Hero eyebrow="Rigweda Products" title="Software products for real business work." text="From HR, AI task reminders, and school learning to AI calling, face recognition, project management, tax filing, and car rentals, every Rigweda product is built, hosted, and supported by our own team." visual="software" image="/renders/application.webp" action="Request a demo" actionTo="/contactus" secondaryAction="Browse products" secondaryTo="/products#product-list" />
       <section className="section product-detail-list" id="product-list">
-        <nav className="product-jump" aria-label="Jump to product">{products.map((product) => <a key={product.slug} href={`#${product.slug}`}>{product.name}</a>)}</nav>
+        <nav className="product-jump" aria-label="Jump to product">{products.map((product) => <a key={product.slug} href={`#${product.slug}`}><ProductMark product={product} size="xs" />{product.name}</a>)}</nav>
         {products.map((product, index) => (
           <article className={`product-detail ${index % 2 ? 'reverse' : ''}`} id={product.slug} key={product.slug}>
             <div className="product-detail-media">
@@ -1765,7 +1833,7 @@ function ProductsPage() {
               <span className={productStatusClass(product.status)}>{product.status}</span>
             </div>
             <div className="product-detail-copy">
-              <span className="product-category">{product.category}</span>
+              <div className="product-brand"><ProductMark product={product} size="md" /><span className="product-category">{product.category}</span></div>
               <h2>{product.name}</h2>
               <p className="product-tagline">{product.tagline}</p>
               <p>{product.description}</p>
@@ -1774,6 +1842,7 @@ function ProductsPage() {
               <div className="product-actions">
                 <Link className="spotlight-cta" to={`/products/${product.slug}`}>View {product.name} <span aria-hidden="true">→</span></Link>
                 <ProductAction />
+                <ProductSiteLink product={product} />
               </div>
             </div>
           </article>
@@ -1792,18 +1861,18 @@ function ProductSpotlights() {
         <p>Every Rigweda product solves one clear business problem. Here is who each one is for and how it works, step by step.</p>
       </div>
       {products.map((product, index) => (
-        <article className={`spotlight ${index % 2 ? 'reverse' : ''}`} key={product.slug} style={{ '--accent': product.accent } as React.CSSProperties}>
+        <article className={`spotlight ${index % 2 ? 'reverse' : ''}`} key={product.slug} style={accentStyle(product)}>
           <div className="spotlight-visual">
             <div className="spotlight-glow" aria-hidden="true" />
             <div className="spotlight-frame">
-              <div className="spotlight-bar" aria-hidden="true"><i /><i /><i /><span>{product.name}</span></div>
+              <div className="spotlight-bar" aria-hidden="true"><i /><i /><i /><span>{product.icon && <img src={product.icon} alt="" />}{product.name}</span></div>
               <img src={product.image} alt={`${product.name} screen`} loading="lazy" />
             </div>
             {product.highlights.map((chip, chipIndex) => <span className={`spotlight-chip chip-${chipIndex + 1}`} key={chip}><b aria-hidden="true" />{chip}</span>)}
           </div>
           <div className="spotlight-copy">
             <span className="spotlight-index">{String(index + 1).padStart(2, '0')}</span>
-            <span className="product-category">{product.category} · {product.status}</span>
+            <div className="product-brand"><ProductMark product={product} size="md" /><span className="product-category">{product.category} · {product.status}</span></div>
             <h3>{product.name}</h3>
             <p className="spotlight-tagline">{product.tagline}</p>
             <p className="spotlight-audience">{product.audience}</p>
@@ -1814,6 +1883,7 @@ function ProductSpotlights() {
             <div className="product-actions">
               <Link className="spotlight-cta" to={`/products/${product.slug}`}>Explore {product.name} <span aria-hidden="true">→</span></Link>
               <ProductAction />
+              <ProductSiteLink product={product} />
             </div>
           </div>
         </article>
@@ -1886,7 +1956,7 @@ function ProductRoadmap() {
               <p className="roadmap-text">{stage.text}</p>
               <ul>
                 {products.filter((product) => product.status === stage.status).map((product) => (
-                  <li key={product.slug}><Link to={`/products/${product.slug}`} style={{ '--accent': product.accent } as React.CSSProperties}><b aria-hidden="true" />{product.name}</Link></li>
+                  <li key={product.slug}><Link to={`/products/${product.slug}`} style={accentStyle(product)}><ProductMark product={product} size="xs" />{product.name}</Link></li>
                 ))}
               </ul>
             </li>

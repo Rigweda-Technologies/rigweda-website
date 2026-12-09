@@ -66,18 +66,18 @@ Use the same phone format (`+91 79890 76809`) everywhere. Before submitting, con
 Rigweda Technologies builds business software: employee monitoring, AI task reminders, school learning, AI calling, and face recognition, plus web and app development.
 
 **Long description (≈700 characters):**
-Rigweda Technologies is a Hyderabad software company that builds, hosts, and supports its own products. Rigweda Monitor combines employee monitoring with HRMS. TaskPulse is an AI task app that follows up by push, voice, and phone call until work is done. GradeSight is a learning platform for K–12 schools and colleges. Rigweda Voice runs multilingual AI voice agents for support and sales calls, and Find Face recognises people in photos and live CCTV. WorkHub, ITR Filing, and RydNGo cover project management, tax filing, and self-drive car rentals. The team also delivers UI/UX design, web and mobile app development, AI solutions, and digital marketing for businesses in India and worldwide.
+Rigweda Technologies is a Hyderabad software company that builds, hosts, and supports its own products. Rigweda Monitor combines employee monitoring with HRMS. Popsky is an AI task app that follows up by push, voice, and phone call until work is done. Scholvia is a learning platform for K–12 schools and colleges. Hellona runs multilingual AI voice agents for support and sales calls, and Recogvo recognises people in photos and live CCTV. Sprintvo, ITR Filing, and RydNGo cover project management, tax filing, and self-drive car rentals. The team also delivers UI/UX design, web and mobile app development, AI solutions, and digital marketing for businesses in India and worldwide.
 
 **Product listings** (software directories, Product Hunt, Google Business Profile → Products). Link each one to its own page, not the home page:
 
 | Product | Category to choose | One-line description | URL |
 |---|---|---|---|
 | Rigweda Monitor | HR / Employee monitoring | Employee monitoring and HRMS in one platform. | https://www.rigweda.com/products/rigweda-monitor |
-| TaskPulse | Productivity / Task management | The AI task app that follows up until it is done. | https://www.rigweda.com/products/taskpulse |
-| GradeSight | Education / Learning management system | One place to teach, learn, and see how every student is doing. | https://www.rigweda.com/products/gradesight |
-| Rigweda Voice | AI / Call center software | AI voice agents that answer and make calls for your business. | https://www.rigweda.com/products/rigweda-voice |
-| Find Face | Security / Face recognition | Face recognition for photos and live CCTV. | https://www.rigweda.com/products/find-face |
-| WorkHub | Project management | One workspace for projects, tasks, and team workflows. | https://www.rigweda.com/products/workhub |
+| Popsky | Productivity / Task management | The AI task app that follows up until it is done. | https://www.rigweda.com/products/popsky |
+| Scholvia | Education / Learning management system | One place to teach, learn, and see how every student is doing. | https://www.rigweda.com/products/scholvia |
+| Hellona | AI / Call center software | AI voice agents that answer and make calls for your business. | https://www.rigweda.com/products/hellona |
+| Recogvo | Security / Face recognition | Face recognition for photos and live CCTV. | https://www.rigweda.com/products/recogvo |
+| Sprintvo | Project management | One workspace for projects, tasks, and team workflows. | https://www.rigweda.com/products/sprintvo |
 | ITR Filing | Tax / Accounting | File taxes and manage compliance with a CA by your side. | https://www.rigweda.com/products/itr-filing |
 | RydNGo | Car rental software | Self-drive car rentals by the hour, day, or week. | https://www.rigweda.com/products/rydngo |
 
@@ -92,12 +92,12 @@ Each page targets one main topic. Don't create a second page that targets the sa
 | Page | Main keywords (India focus) |
 |---|---|
 | /products/rigweda-monitor | employee monitoring software, HRMS software India, employee activity tracking, productivity monitoring software |
-| /products/workhub | project management software, task management tool for teams, work management software |
+| /products/sprintvo | project management software, task management tool for teams, work management software |
 | /products/rydngo | car rental software, self drive car rental platform, car rental booking system |
-| /products/rigweda-voice | AI voice agent, AI calling software, AI call center software India, voice bot |
-| /products/find-face | face recognition software, CCTV face recognition, face attendance system |
-| /products/taskpulse | AI task reminder app, reminder app with phone call, AI to-do list, accountability app |
-| /products/gradesight | learning management system, LMS for schools, school learning platform, online gradebook (US K–12 and colleges are the target market) |
+| /products/hellona | AI voice agent, AI calling software, AI call center software India, voice bot |
+| /products/recogvo | face recognition software, CCTV face recognition, face attendance system |
+| /products/popsky | AI task reminder app, reminder app with phone call, AI to-do list, accountability app |
+| /products/scholvia | learning management system, LMS for schools, school learning platform, online gradebook (US K–12 and colleges are the target market) |
 | /products/itr-filing | online ITR filing platform, CA assisted tax filing, GST compliance software |
 | /seo-services, /ppc-services, /smm-services, /digital-marketing | SEO company in Hyderabad, PPC agency Hyderabad, social media marketing agency Hyderabad |
 | /web-development, /webdesign, /wordpress-development, /ecommerce-development | web development company Hyderabad, website design company Hyderabad, WordPress developer, ecommerce website development |
@@ -121,11 +121,11 @@ The /blog page has no posts yet. Every post should answer a real question a buye
 1. Employee monitoring in India: what is legal and how to roll it out (→ Rigweda Monitor)
 2. How to track remote team productivity without micromanaging (→ Rigweda Monitor)
 3. HRMS vs. employee monitoring software: which one do you need? (→ Rigweda Monitor)
-4. How AI voice agents handle customer support calls (→ Rigweda Voice)
-5. AI calling for sales follow-ups: setup, costs, and compliance in India (→ Rigweda Voice)
-6. Face recognition attendance vs. biometric machines (→ Find Face)
-7. Why to-do lists fail and what actually gets tasks done (→ TaskPulse)
-8. How to choose a learning management system for a K–12 school (→ GradeSight)
+4. How AI voice agents handle customer support calls (→ Hellona)
+5. AI calling for sales follow-ups: setup, costs, and compliance in India (→ Hellona)
+6. Face recognition attendance vs. biometric machines (→ Recogvo)
+7. Why to-do lists fail and what actually gets tasks done (→ Popsky)
+8. How to choose a learning management system for a K–12 school (→ Scholvia)
 9. How to start a self-drive car rental business in India (→ RydNGo)
 10. ITR filing checklist for salaried employees, by financial year (→ ITR Filing; update it every year)
 11. How much does a business website cost in Hyderabad? (→ web development)
@@ -146,7 +146,7 @@ Never buy links or use link farms. Google penalises them. Good sources:
 
 ## 8. Social media (consistent, not daily)
 
-- LinkedIn: 2–3 posts a week from the company page, plus founders and team resharing. Best channel for B2B products (Monitor, WorkHub, Voice).
+- LinkedIn: 2–3 posts a week from the company page, plus founders and team resharing. Best channel for B2B products (Monitor, Sprintvo, Hellona).
 - Instagram and Facebook: product demos as Reels, behind-the-scenes, hiring. Best for RydNGo and ITR Filing audiences.
 - Every post that mentions a product links to its /products/... page, not the home page.
 - Add UTM tags to links so GA4 shows which posts bring leads, e.g. `?utm_source=linkedin&utm_medium=social&utm_campaign=monitor-launch`.
@@ -157,7 +157,7 @@ Start only after steps 3–4 of the launch checklist, otherwise you can't measur
 
 - **Google Search ads**, one campaign per product, sending traffic to its /products/... page. Start with exact and phrase match on the section 4 keywords and a small daily budget. Optimise for the `generate_lead` key event.
 - **Brand campaign**: bid on "Rigweda" so competitors can't take your name.
-- **LinkedIn ads** for Rigweda Monitor and WorkHub, targeting HR managers and founders at 50–500 employee companies in India.
+- **LinkedIn ads** for Rigweda Monitor and Sprintvo, targeting HR managers and founders at 50–500 employee companies in India.
 - **Meta ads** for RydNGo and ITR Filing (consumer audiences), using Reels of the product.
 - **Remarketing**: show ads to people who visited a product page but didn't contact you.
 - Before running Google Ads, replace the one-line privacy policy with a full one (data collected, cookies and analytics, retention, contact, DPDP Act 2023 rights). Google Ads can reject sites without one.
