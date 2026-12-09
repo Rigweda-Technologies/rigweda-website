@@ -42,10 +42,11 @@ function softwareApplication(product) {
     '@type': 'SoftwareApplication',
     name: product.name,
     description: product.description,
-    applicationCategory: 'BusinessApplication',
+    applicationCategory: product.appCategory ?? 'BusinessApplication',
     operatingSystem: product.platforms.join(', '),
-    image: `${SITE_URL}${product.image}`,
+    image: [`${SITE_URL}/images/og/${product.slug}.jpg`, `${SITE_URL}${product.image}`],
     url: `${SITE_URL}/products/${product.slug}`,
+    ...(product.siteLive ? { sameAs: [`https://${product.site}`] } : {}),
     featureList: product.features,
     publisher: { '@id': orgId }
   };
@@ -139,6 +140,9 @@ function buildPage(url) {
   page = replaceTag(page, /<meta property="og:url" content="[^"]*" \/>/, `<meta property="og:url" content="${escapeAttr(head.canonical)}" />`);
   page = replaceTag(page, /<meta name="twitter:title" content="[^"]*" \/>/, `<meta name="twitter:title" content="${escapeAttr(head.title)}" />`);
   page = replaceTag(page, /<meta name="twitter:description" content="[^"]*" \/>/, `<meta name="twitter:description" content="${escapeAttr(head.description)}" />`);
+  page = replaceTag(page, /<meta property="og:image" content="[^"]*" \/>/, `<meta property="og:image" content="${escapeAttr(head.image)}" />`);
+  page = replaceTag(page, /<meta property="og:image:alt" content="[^"]*" \/>/, `<meta property="og:image:alt" content="${escapeAttr(head.imageAlt)}" />`);
+  page = replaceTag(page, /<meta name="twitter:image" content="[^"]*" \/>/, `<meta name="twitter:image" content="${escapeAttr(head.image)}" />`);
   const extraHead = [verificationTags(), `<script type="application/ld+json">${schema}</script>`].filter(Boolean).join('\n    ');
   page = page.replace('</head>', `    ${extraHead}\n  </head>`);
   page = replaceTag(page, /<div id="root"><\/div>/, `<div id="root">${html}</div>`);
