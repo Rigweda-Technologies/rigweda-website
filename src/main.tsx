@@ -81,13 +81,18 @@ const serviceArtwork = {
 //   steps (3 "how it works" steps), highlights (2 short chips floating on the screenshot),
 //   features (all shown on the products page),
 //   platforms, image (put files in /public/images/products/ and use '/images/products/your-file.webp'),
-//   site (the product's own web address, e.g. 'monitor.rigweda.com'),
+//   site (the product's own web address, e.g. 'monitor.rigweda.com'); add siteLive: true once that address
+//   opens (DNS and HTTPS set up) — only then is it linked on the site,
+//   appCategory (schema.org application category for search results),
+//   share card: run `node scripts/make-og-images.mjs` after adding or changing a product,
 //   icon + logo (brand mark and wordmark SVGs in /public/images/products/logos/), or monogram (2–3 letters)
 //   when the product has no logo yet,
 //   status ('Live' | 'Beta' | 'Early Access' | 'Coming Soon').
 const products = [
   {
     slug: 'rigweda-monitor',
+    siteLive: true,
+    appCategory: 'BusinessApplication',
     site: 'monitor.rigweda.com',
     icon: '/images/products/logos/rigweda-monitor-icon.svg',
     logo: '/images/products/logos/rigweda-monitor-logo.svg',
@@ -109,6 +114,7 @@ const products = [
   },
   {
     slug: 'popsky',
+    appCategory: 'BusinessApplication',
     site: 'popsky.rigweda.com',
     icon: '/images/products/logos/popsky-icon.svg',
     logo: '/images/products/logos/popsky-logo.svg',
@@ -130,6 +136,7 @@ const products = [
   },
   {
     slug: 'scholvia',
+    appCategory: 'EducationalApplication',
     site: 'scholvia.rigweda.com',
     icon: '/images/products/logos/scholvia-icon.svg',
     logo: '/images/products/logos/scholvia-logo.svg',
@@ -151,6 +158,7 @@ const products = [
   },
   {
     slug: 'hellona',
+    appCategory: 'CommunicationApplication',
     site: 'hellona.rigweda.com',
     icon: '/images/products/logos/hellona-icon.svg',
     logo: '/images/products/logos/hellona-logo.svg',
@@ -172,6 +180,7 @@ const products = [
   },
   {
     slug: 'recogvo',
+    appCategory: 'SecurityApplication',
     site: 'recogvo.rigweda.com',
     icon: '/images/products/logos/recogvo-icon.svg',
     logo: '/images/products/logos/recogvo-logo.svg',
@@ -193,6 +202,7 @@ const products = [
   },
   {
     slug: 'sprintvo',
+    appCategory: 'BusinessApplication',
     site: 'sprintvo.rigweda.com',
     icon: '/images/products/logos/sprintvo-icon.svg',
     logo: '/images/products/logos/sprintvo-logo.svg',
@@ -214,6 +224,7 @@ const products = [
   },
   {
     slug: 'itr-filing',
+    appCategory: 'FinanceApplication',
     site: 'itrfiling.rigweda.com',
     monogram: 'ITR',
     seoTitle: 'Online ITR Filing & CA Compliance Platform | Rigweda',
@@ -234,6 +245,7 @@ const products = [
   },
   {
     slug: 'rydngo',
+    appCategory: 'TravelApplication',
     site: 'rydngo.rigweda.com',
     monogram: 'RN',
     seoTitle: 'Self-Drive Car Rental Software | RydNGo by Rigweda',
@@ -326,13 +338,17 @@ export const SITE_URL = 'https://www.rigweda.com';
 
 // While pages are pre-rendered at build time, HeadMeta records each page's tags here
 // so scripts/prerender.mjs can write them into that page's HTML.
-export const ssrHead: { current: null | { title: string; description: string; keywords: string; canonical: string; noindex: boolean } } = { current: null };
+export const ssrHead: { current: null | { title: string; description: string; keywords: string; canonical: string; noindex: boolean; image: string; imageAlt: string } } = { current: null };
+
+// The default social share card; product pages use their own (scripts/make-og-images.mjs makes both).
+const DEFAULT_SHARE_IMAGE = '/images/og/rigweda.jpg';
 
 const isBrowser = typeof window !== 'undefined';
 
-function HeadMeta({ title, description, keywords = '', path = '/', noindex = false }) {
+function HeadMeta({ title, description, keywords = '', path = '/', noindex = false, image = DEFAULT_SHARE_IMAGE, imageAlt = 'Rigweda Technologies' }) {
   const canonical = `${SITE_URL}${path}`;
-  if (!isBrowser) ssrHead.current = { title, description, keywords, canonical, noindex };
+  const imageUrl = `${SITE_URL}${image}`;
+  if (!isBrowser) ssrHead.current = { title, description, keywords, canonical, noindex, image: imageUrl, imageAlt };
 
   useEffect(() => {
     document.title = title;
@@ -344,9 +360,12 @@ function HeadMeta({ title, description, keywords = '', path = '/', noindex = fal
     setMeta('property', 'og:url', canonical);
     setMeta('name', 'twitter:title', title);
     setMeta('name', 'twitter:description', description);
+    setMeta('property', 'og:image', imageUrl);
+    setMeta('property', 'og:image:alt', imageAlt);
+    setMeta('name', 'twitter:image', imageUrl);
     setCanonical(canonical);
     // Page views are sent by GA4 Enhanced Measurement (browser-history page changes), not from here.
-  }, [title, description, keywords, canonical, noindex]);
+  }, [title, description, keywords, canonical, noindex, imageUrl, imageAlt]);
   return null;
 }
 
@@ -782,7 +801,7 @@ function TeamOrbitGraphic() {
   );
 }
 
-type Product = (typeof products)[number] & { icon?: string; logo?: string; monogram?: string };
+type Product = (typeof products)[number] & { icon?: string; logo?: string; monogram?: string; siteLive?: boolean };
 
 // Picks dark or white text for anything printed on the product's accent colour.
 function accentStyle(product: Product) {
@@ -1741,6 +1760,7 @@ function About() {
 const productStatusClass = (status) => `product-status status-${status.toLowerCase().replace(/\s+/g, '-')}`;
 
 function ProductSiteLink({ product }: { product: Product }) {
+  if (!product.siteLive) return null;
   return <a className="product-link product-site-link" href={`https://${product.site}`} target="_blank" rel="noopener">{product.site} <span aria-hidden="true">↗</span></a>;
 }
 
@@ -1755,7 +1775,7 @@ function ProductPage() {
   const others = products.filter((item) => item.slug !== product.slug);
   return (
     <>
-      <HeadMeta title={product.seoTitle} description={product.seoDescription} keywords={product.keywords} path={`/products/${product.slug}`} />
+      <HeadMeta title={product.seoTitle} description={product.seoDescription} keywords={product.keywords} path={`/products/${product.slug}`} image={`/images/og/${product.slug}.jpg`} imageAlt={`${product.name} by Rigweda Technologies: ${product.tagline}`} />
       <section className="section product-page-hero">
         <nav className="breadcrumbs" aria-label="Breadcrumb"><Link to="/">Home</Link><span aria-hidden="true">/</span><Link to="/products">Products</Link><span aria-hidden="true">/</span><span aria-current="page">{product.name}</span></nav>
         <article className="spotlight" style={accentStyle(product)}>
