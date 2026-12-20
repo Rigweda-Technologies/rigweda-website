@@ -93,7 +93,7 @@ const products = [
     slug: 'rigweda-monitor',
     siteLive: true,
     appCategory: 'BusinessApplication',
-    site: 'monitor.rigweda.com',
+    site: 'rigwedamonitor.com',
     icon: '/images/products/logos/rigweda-monitor-icon.svg',
     logo: '/images/products/logos/rigweda-monitor-logo.svg',
     seoTitle: 'Employee Monitoring & HRMS Software | Rigweda Monitor',
