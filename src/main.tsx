@@ -113,25 +113,25 @@ const products = [
     status: 'Live'
   },
   {
-    slug: 'popsky',
+    slug: 'habilton',
     appCategory: 'BusinessApplication',
-    site: 'popsky.rigweda.com',
-    icon: '/images/products/logos/popsky-icon.svg',
-    logo: '/images/products/logos/popsky-logo.svg',
-    seoTitle: 'AI Task Reminder App with Calls | Popsky by Rigweda',
-    seoDescription: 'Popsky is an AI task reminder app that escalates from push notifications to voice alerts to phone calls until you finish, with focus mode and streaks.',
+    site: 'habilton.rigweda.com',
+    icon: '/images/products/logos/habilton-icon.svg',
+    logo: '/images/products/logos/habilton-logo.svg',
+    seoTitle: 'AI Task Reminder App with Calls | Habilton by Rigweda',
+    seoDescription: 'Habilton is an AI task reminder app that escalates from push notifications to voice alerts to phone calls until you finish, with focus mode and streaks.',
     keywords: 'AI task reminder app, task reminder with phone call, AI to-do list, accountability app, productivity app',
     accent: '#5a5fd8',
     audience: 'For students, professionals, and anyone who keeps putting things off.',
     steps: ['Add a task and its deadline', 'Get an AI daily briefing and nudges at the right time', 'Finish it in focus mode and keep your balloon floating'],
     highlights: ['Push → voice → call', 'AI daily briefing'],
-    name: 'Popsky',
+    name: 'Habilton',
     category: 'AI Productivity',
     tagline: 'The AI task app that follows up until it is done.',
-    description: 'Popsky is not a passive to-do list. An AI daily briefing sets your priorities, then reminders escalate from a push notification to a voice alert to a real phone call until the task is finished. Every task floats as a balloon in your sky, and it pops if you miss it.',
+    description: 'Habilton is not a passive to-do list. An AI daily briefing sets your priorities, then reminders escalate from a push notification to a voice alert to a real phone call until the task is finished. Every task floats as a balloon in your sky, and it pops if you miss it.',
     features: ['AI daily briefing and smart prioritisation', 'Escalating reminders: push, voice alert, then phone call', 'Focus timer that pauses other reminders', 'Balloon sky that turns tasks into a game', 'Weekly stats, streaks, and your best time of day', 'Quiet hours and per-task reminder control'],
     platforms: ['iOS', 'Android'],
-    image: '/images/products/popsky.webp',
+    image: '/images/products/habilton.webp',
     status: 'Live'
   },
   {
@@ -908,7 +908,7 @@ function HomeHero() {
 function Home() {
   return (
     <div className="home-page">
-      <HeadMeta title="Rigweda Technologies | HRMS, AI Voice & Business Software" description="Rigweda Technologies builds its own software: Rigweda Monitor, Popsky, Scholvia for schools, Hellona AI calling, Recogvo face recognition, Sprintvo, ITR Filing, and RydNGo, plus web, app, and AI services." keywords="Rigweda Technologies, Rigweda products, HRMS software, employee monitoring, AI voice agent, face recognition, task management, ITR filing, car rental software" />
+      <HeadMeta title="Rigweda Technologies | HRMS, AI Voice & Business Software" description="Rigweda Technologies builds its own software: Rigweda Monitor, Habilton, Scholvia for schools, Hellona AI calling, Recogvo face recognition, Sprintvo, ITR Filing, and RydNGo, plus web, app, and AI services." keywords="Rigweda Technologies, Rigweda products, HRMS software, employee monitoring, AI voice agent, face recognition, task management, ITR filing, car rental software" />
       <HomeHero />
       <ProductLogoWall />
       <ProductStats />
@@ -1842,7 +1842,7 @@ function ProductsPage() {
   }, [location.hash]);
   return (
     <>
-      <HeadMeta title="Our Products | Rigweda Technologies" description="Rigweda Technologies products: Rigweda Monitor employee monitoring and HRMS, Popsky AI reminders, Scholvia learning platform, Hellona AI calling, Recogvo face recognition, Sprintvo, ITR Filing, and RydNGo." keywords="Rigweda products, HRMS software, employee monitoring, task management, ITR filing software, car rental software, AI voice agent, face recognition, LMS for schools, AI task reminder app" path="/products" />
+      <HeadMeta title="Our Products | Rigweda Technologies" description="Rigweda Technologies products: Rigweda Monitor employee monitoring and HRMS, Habilton AI reminders, Scholvia learning platform, Hellona AI calling, Recogvo face recognition, Sprintvo, ITR Filing, and RydNGo." keywords="Rigweda products, HRMS software, employee monitoring, task management, ITR filing software, car rental software, AI voice agent, face recognition, LMS for schools, AI task reminder app" path="/products" />
       <Hero eyebrow="Rigweda Products" title="Software products for real business work." text="From HR, AI task reminders, and school learning to AI calling, face recognition, project management, tax filing, and car rentals, every Rigweda product is built, hosted, and supported by our own team." visual="software" image="/renders/application.webp" action="Request a demo" actionTo="/contactus" secondaryAction="Browse products" secondaryTo="/products#product-list" />
       <section className="section product-detail-list" id="product-list">
         <nav className="product-jump" aria-label="Jump to product">{products.map((product) => <a key={product.slug} href={`#${product.slug}`}><ProductMark product={product} size="xs" />{product.name}</a>)}</nav>

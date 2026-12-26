@@ -66,14 +66,14 @@ Use the same phone format (`+91 79890 76809`) everywhere. Before submitting, con
 Rigweda Technologies builds business software: employee monitoring, AI task reminders, school learning, AI calling, and face recognition, plus web and app development.
 
 **Long description (≈700 characters):**
-Rigweda Technologies is a Hyderabad software company that builds, hosts, and supports its own products. Rigweda Monitor combines employee monitoring with HRMS. Popsky is an AI task app that follows up by push, voice, and phone call until work is done. Scholvia is a learning platform for K–12 schools and colleges. Hellona runs multilingual AI voice agents for support and sales calls, and Recogvo recognises people in photos and live CCTV. Sprintvo, ITR Filing, and RydNGo cover project management, tax filing, and self-drive car rentals. The team also delivers UI/UX design, web and mobile app development, AI solutions, and digital marketing for businesses in India and worldwide.
+Rigweda Technologies is a Hyderabad software company that builds, hosts, and supports its own products. Rigweda Monitor combines employee monitoring with HRMS. Habilton is an AI task app that follows up by push, voice, and phone call until work is done. Scholvia is a learning platform for K–12 schools and colleges. Hellona runs multilingual AI voice agents for support and sales calls, and Recogvo recognises people in photos and live CCTV. Sprintvo, ITR Filing, and RydNGo cover project management, tax filing, and self-drive car rentals. The team also delivers UI/UX design, web and mobile app development, AI solutions, and digital marketing for businesses in India and worldwide.
 
 **Product listings** (software directories, Product Hunt, Google Business Profile → Products). Link each one to its own page, not the home page:
 
 | Product | Category to choose | One-line description | URL |
 |---|---|---|---|
 | Rigweda Monitor | HR / Employee monitoring | Employee monitoring and HRMS in one platform. | https://www.rigweda.com/products/rigweda-monitor |
-| Popsky | Productivity / Task management | The AI task app that follows up until it is done. | https://www.rigweda.com/products/popsky |
+| Habilton | Productivity / Task management | The AI task app that follows up until it is done. | https://www.rigweda.com/products/habilton |
 | Scholvia | Education / Learning management system | One place to teach, learn, and see how every student is doing. | https://www.rigweda.com/products/scholvia |
 | Hellona | AI / Call center software | AI voice agents that answer and make calls for your business. | https://www.rigweda.com/products/hellona |
 | Recogvo | Security / Face recognition | Face recognition for photos and live CCTV. | https://www.rigweda.com/products/recogvo |
@@ -96,7 +96,7 @@ Each page targets one main topic. Don't create a second page that targets the sa
 | /products/rydngo | car rental software, self drive car rental platform, car rental booking system |
 | /products/hellona | AI voice agent, AI calling software, AI call center software India, voice bot |
 | /products/recogvo | face recognition software, CCTV face recognition, face attendance system |
-| /products/popsky | AI task reminder app, reminder app with phone call, AI to-do list, accountability app |
+| /products/habilton | AI task reminder app, reminder app with phone call, AI to-do list, accountability app |
 | /products/scholvia | learning management system, LMS for schools, school learning platform, online gradebook (US K–12 and colleges are the target market) |
 | /products/itr-filing | online ITR filing platform, CA assisted tax filing, GST compliance software |
 | /seo-services, /ppc-services, /smm-services, /digital-marketing | SEO company in Hyderabad, PPC agency Hyderabad, social media marketing agency Hyderabad |
@@ -124,7 +124,7 @@ The /blog page has no posts yet. Every post should answer a real question a buye
 4. How AI voice agents handle customer support calls (→ Hellona)
 5. AI calling for sales follow-ups: setup, costs, and compliance in India (→ Hellona)
 6. Face recognition attendance vs. biometric machines (→ Recogvo)
-7. Why to-do lists fail and what actually gets tasks done (→ Popsky)
+7. Why to-do lists fail and what actually gets tasks done (→ Habilton)
 8. How to choose a learning management system for a K–12 school (→ Scholvia)
 9. How to start a self-drive car rental business in India (→ RydNGo)
 10. ITR filing checklist for salaried employees, by financial year (→ ITR Filing; update it every year)
