@@ -5,7 +5,8 @@
   "redirects": [
     { "source": "/portfolio", "destination": "/products", "permanent": true },
     { "source": "/index", "destination": "/", "permanent": true },
-    { "source": "/products/taskpulse", "destination": "/products/popsky", "permanent": true },
+    { "source": "/products/taskpulse", "destination": "/products/habilton", "permanent": true },
+    { "source": "/products/popsky", "destination": "/products/habilton", "permanent": true },
     { "source": "/products/gradesight", "destination": "/products/scholvia", "permanent": true },
     { "source": "/products/rigweda-voice", "destination": "/products/hellona", "permanent": true },
     { "source": "/products/find-face", "destination": "/products/recogvo", "permanent": true },
