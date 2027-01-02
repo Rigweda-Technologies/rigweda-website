@@ -3223,24 +3223,11 @@ h2 {
   overflow: visible;
 }
 .hero-applications .visual3d .visual-core img {
-  width: 90%;
-  height: 88%;
-  margin: auto;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
-  opacity: .98;
+  opacity: .85;
   mix-blend-mode: multiply;
-  transform: perspective(1300px) rotateY(-7deg) rotateX(2deg) translateZ(18px);
-  transform-style: preserve-3d;
-  filter: drop-shadow(0 32px 32px rgba(14, 83, 151, .2));
-  animation: applicationsImageFloat 7s ease-in-out infinite;
-  -webkit-mask-image: radial-gradient(ellipse 82% 78% at 50% 50%, #000 48%, rgba(0,0,0,.82) 64%, transparent 100%);
-  mask-image: radial-gradient(ellipse 82% 78% at 50% 50%, #000 48%, rgba(0,0,0,.82) 64%, transparent 100%);
-  -webkit-mask-composite: source-over;
-  mask-composite: add;
-}
-@keyframes applicationsImageFloat {
-  0%, 100% { transform: perspective(1300px) rotateY(-7deg) rotateX(2deg) translate3d(0, 0, 18px); }
-  50% { transform: perspective(1300px) rotateY(-7deg) rotateX(2deg) translate3d(0, -9px, 28px); }
 }
 .hero-applications .float-chip {
   z-index: 2;
@@ -3270,11 +3257,6 @@ h2 {
   .hero-applications .hero-lede { font-size: .98rem; }
   .hero-applications .hero-actions { margin-top: 24px; }
   .hero-applications .visual3d { justify-self: center; width: min(580px, 112vw); min-height: 370px; margin: -28px -8vw -35px; transform: none; }
-  .hero-applications .visual3d .visual-core img { animation-name: applicationsImageFloatMobile; }
-  @keyframes applicationsImageFloatMobile {
-    0%, 100% { transform: perspective(1100px) rotateY(-3deg) rotateX(1deg) translate3d(0, 0, 8px); }
-    50% { transform: perspective(1100px) rotateY(-3deg) rotateX(1deg) translate3d(0, -6px, 14px); }
-  }
   .hero-applications .float-chip { display: none; }
 }
 
